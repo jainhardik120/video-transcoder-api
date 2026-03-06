@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.592.0",
+    "@aws-sdk/client-s3": "^3.1004.0",
     "ioredis": "^5.4.1",
     "mime-types": "^2.1.35"
   }
